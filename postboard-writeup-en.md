@@ -196,7 +196,8 @@ adb shell am start -a android.intent.action.VIEW \
 
 ### 5.4 Step 3 — Result (RCE proof)
 `decode` succeeds → enters `try` → our JS runs → `postCowsayMessage("; id")` → `runCowsay` executes `cowsay.sh ; id`. The output of `id` (uid=...) appears as a new message on the board = proof of **Remote Code Execution** in the app context.
-> ![Screenshot 10 - RCE proof](images/10-rce-proof.png)
+
+![Screenshot 10 - RCE proof](images/10-rce-proof.png)
 
 ---
 
